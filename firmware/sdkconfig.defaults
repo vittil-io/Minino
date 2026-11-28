@@ -180,3 +180,7 @@ CONFIG_MININO_BT_STACK=y
 # over). The SDR build variant (sdkconfig.sdr) turns the app on and the two
 # stacks off, which is what makes it fit.
 CONFIG_SDR_ENABLE=y
+
+# Vittil: the coredump kept in flash (ELF format) until the SDK has uploaded it
+CONFIG_ESP_COREDUMP_ENABLE_TO_FLASH=y
+CONFIG_ESP_COREDUMP_DATA_FORMAT_ELF=y

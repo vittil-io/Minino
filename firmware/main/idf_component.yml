@@ -33,3 +33,4 @@ dependencies:
   #   # All dependencies of `main` are public by default.
   #   public: true
   espressif/esp-modbus: ^2.0.2
+  vittil-io/vittil: "^0.1.5"

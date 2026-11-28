@@ -24,6 +24,7 @@
 #include "sleep_mode.h"
 #include "surveillance_module.h"
 #include "uart_bridge.h"
+#include "vittil.h"
 #include "wifi_service.h"
 
 // Core components
@@ -42,6 +43,8 @@
 static const char* TAG = "main";
 
 void app_main() {
+  vittil_start();
+
   // Initialize core systems FIRST
   error_handler_init();
   task_manager_init();
